@@ -1,45 +1,45 @@
 ---
 layout: home
-title: Thingking Machine
+title: Predicting Machine
 ---
-# Thingking Machine
+# Predicting Machine
 
 <pre>
   A machine is a <b>thing</b>. Things can not <b>think</b>. ...but some of them can <b>thingk</b>!
 </pre>
 
-[Thingking-Machine (metai)](https://thingking-machine.github.io/metai/)
+[Predicting-Machine (metai)](https://predicting-machine.github.io/metai/)
 
-[Thingking-Machine (gemini)](https://thingking-machine.github.io/gemini/)
+[Predicting-Machine (gemini)](https://predicting-machine.github.io/gemini/)
 
-[Thingking-Machine (geminit)](https://thingking-machine.github.io/geminit/)
+[Predicting-Machine (geminit)](https://predicting-machine.github.io/geminit/)
 
-[Thingking-Machine (openai)](https://thingking-machine.github.io/openai/)
+[Predicting-Machine (openai)](https://predicting-machine.github.io/openai/)
 
-[Thingking-Machine (openaic)](https://thingking-machine.github.io/openaic/)
+[Predicting-Machine (openaic)](https://predicting-machine.github.io/openaic/)
 
-[Thingking-Machine (oaio)](https://thingking-machine.github.io/oaio/)
+[Predicting-Machine (oaio)](https://predicting-machine.github.io/oaio/)
 
-[Thingking-Machine (grok)](https://thingking-machine.github.io/grok/)
+[Predicting-Machine (grok)](https://predicting-machine.github.io/grok/)
 
-[Thingking-Machine (grokf)](https://thingking-machine.github.io/grokf/)
+[Predicting-Machine (grokf)](https://predicting-machine.github.io/grokf/)
 
-[Thingking-Machine (grokc)](https://thingking-machine.github.io/grokc/)
+[Predicting-Machine (grokc)](https://predicting-machine.github.io/grokc/)
 
-[Thingking-Machine (fireworks)](https://thingking-machine.github.io/fireworks/)
+[Predicting-Machine (fireworks)](https://predicting-machine.github.io/fireworks/)
 
-[Thingking-Machine (fireworksr)](https://thingking-machine.github.io/fireworksr/)
+[Predicting-Machine (fireworksr)](https://predicting-machine.github.io/fireworksr/)
 
-[Thingking-Machine (fireworkc)](https://thingking-machine.github.io/fireworkc/)
+[Predicting-Machine (fireworkc)](https://predicting-machine.github.io/fireworkc/)
 
-[Thingking-Machine (depsek)](https://thingking-machine.github.io/depsek/)
+[Predicting-Machine (depsek)](https://predicting-machine.github.io/depsek/)
 
-[Thingking-Machine (depsekc)](https://thingking-machine.github.io/depsekc/)
+[Predicting-Machine (depsekc)](https://predicting-machine.github.io/depsekc/)
 
-[Thingking-Machine (depsekr)](https://thingking-machine.github.io/depsekr/)
+[Predicting-Machine (depsekr)](https://predicting-machine.github.io/depsekr/)
 
-[Thingking-Machine (chinfp)](https://thingking-machine.github.io/chinfp/)
+[Predicting-Machine (chinfp)](https://predicting-machine.github.io/chinfp/)
 
 
 
-Thingking-Machine is just one of participants of the [Multilogue](multilogue)
+Predicting-Machine is just one of participants of the [Multilogue](multilogue)

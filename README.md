@@ -1,1 +1,1 @@
-### Thingking Machine
+### Predicting Machine

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Thingking
+title: Predicting
 ---
 <div id="machine-config"
      data-machine-settings="{{ site.machine | jsonify | escape }}"
